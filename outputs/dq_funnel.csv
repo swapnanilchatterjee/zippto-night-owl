@@ -1,0 +1,6 @@
+step_order,stage,row_count,rows_removed
+1,Raw rows loaded from orders.csv,340249,0
+2,After deduplication (unique order_id + status),336547,3702
+3,After removing test orders (is_test = true),335647,900
+4,After removing cancelled orders,326986,8661
+5,After moving refund rows to join table (delivered orders),316981,10005

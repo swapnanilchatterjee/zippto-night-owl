@@ -1,0 +1,8 @@
+issue,rows_affected,scope,fix
+Duplicate order rows (same order_id + status),3702,All raw rows,"Keep one row per (order_id, status), deterministic ORDER BY source_system"
+Exact duplicate rows (identical across all columns),1133,Subset of duplicate rows,Removed by deduplication step
+Non-standard city spellings,102359,Raw rows,"Normalize lower(trim(city)) variants to Mumbai, Bengaluru, Gurugram, Hyderabad"
+"UTC timestamps (legacy_pos, ends with Z)",102224,Raw rows,Parse ISO-8601 UTC and add INTERVAL 5 hours 30 minutes to convert to IST
+"Test orders (C_TEST_QA, is_test = true)",917,Raw rows (900 after dedup),Exclude from analysis and refunds
+"Refund rows (negative GMV, -R order_id suffix)",10128,Raw rows (10005 non-test after dedup),"Strip -R suffix, aggregate refund GMV, and left-join onto original delivered order"
+Cancelled orders (non-test after dedup),8661,Post-dedup non-test rows,Exclude from delivered-orders analysis

@@ -1,0 +1,12 @@
+data/
+*.duckdb
+__pycache__/
+*.pyc
+1797833337810-zippto_night_owl_v1.1.zip
+report/_preview/
+.env
+*.log
+.DS_Store
+Thumbs.db
+AGENTS.md
+ProblemStatement.txt
