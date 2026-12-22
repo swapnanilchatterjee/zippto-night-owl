@@ -9,11 +9,11 @@ End-to-end analytics pipeline, A/B experiment readout, dashboard exports, and ex
 - **City night CM/order:** Hyderabad **−₹52.14**, Gurugram **−₹50.65**, Mumbai **−₹9.41**, Bengaluru **−₹1.77**.
 - **Free delivery A/B lift:** **+14.85%** on average in night orders per assigned user (0.7467 vs 0.6501, p < 0.001), but the lift faded from **+36.6%** in Week 1 to **0.0%** in Week 8 and lowered margin per user by **₹7.47** before store cost.
 
-## Links (replace placeholders before submitting)
+## Links
 - **Dataset:** https://d2ufls9ug2ki79.cloudfront.net/uploaded/1797833337810-zippto_night_owl_v1.1.zip
-- **GitHub Repository:** `[ADD PUBLIC GITHUB REPO URL]`
-- **Looker Studio (Data Studio) Dashboard:** `[ADD PUBLIC INCOGNITO-VERIFIED LOOKER STUDIO URL]`
-- **Report PDF:** `report/Zippto_Night_Owl_Report.pdf` (or `[ADD PUBLIC DRIVE / PDF URL]`)
+- **GitHub Repository:** https://github.com/swapnanilchatterjee/zippto-night-owl
+- **Live Dashboard (Streamlit on Render):** https://zippto-night-owl-dashboard.onrender.com
+- **Report PDF:** https://github.com/swapnanilchatterjee/zippto-night-owl/blob/main/report/Zippto_Night_Owl_Report.pdf
 
 ## How to Run
 1. Install Python 3.10+ and dependencies:

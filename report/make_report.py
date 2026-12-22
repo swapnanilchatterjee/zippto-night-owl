@@ -652,11 +652,11 @@ def build_pdf(d, charts):
     story.append(Paragraph("6. Live Dashboard (M5)", s_h2))
     dash_box = Table(
         [[Paragraph(
-            "<b>Looker Studio (Data Studio) link:</b> <i>[Paste public incognito-verified Looker Studio URL before submitting]</i><br/>"
-            "<b>Data sources uploaded:</b> <code>outputs/dash_orders.csv</code>, <code>outputs/dash_customers.csv</code>, <code>outputs/experiment_weekly.csv</code>.<br/>"
-            "<b>Filters:</b> city, hour_band, week, experiment_group, launch_period (default: <code>post</code>) + drill-down city → store_id.<br/>"
-            "<b>Screenshot check:</b> Insert a screenshot of Page 1 (Overview) &amp; Page 2 (Customers &amp; Experiment) here once built, verifying "
-            f"night CM = {rs(night.cm_per_order)}, day CM = {rs(day.cm_per_order)}, night AOV = {rs(q459.loc['night','aov'])}, day AOV = {rs(q459.loc['day','aov'])}, night repeat = {d['q8']:.2f}%.",
+            "<b>Live Dashboard (Streamlit on Render):</b> <font color='#2563EB'>https://zippto-night-owl-dashboard.onrender.com</font><br/>"
+            "<b>GitHub Repository:</b> <font color='#2563EB'>https://github.com/swapnanilchatterjee/zippto-night-owl</font><br/>"
+            "<b>Data sources:</b> <code>outputs/dash_orders.csv</code>, <code>outputs/dash_customers.csv</code>, <code>outputs/experiment_weekly.csv</code>, <code>outputs/experiment_results.csv</code>, <code>outputs/ue_*.csv</code>, <code>outputs/dq_*.csv</code>.<br/>"
+            "<b>Tabs &amp; filters:</b> Overview (city, hour_band, week, experiment_group, launch_period default <code>post</code>, City → Store drill-down), Customers &amp; Experiment (repeat rate + weekly novelty chart), Unit Economics &amp; Data Quality.<br/>"
+            f"<b>Verified metrics (post-launch):</b> night CM = {rs(night.cm_per_order)}, day CM = {rs(day.cm_per_order)}, night AOV = {rs(q459.loc['night','aov'])}, day AOV = {rs(q459.loc['day','aov'])}, night repeat = {d['q8']:.2f}%.",
             s_body
         )]],
         colWidths=[178 * mm],
